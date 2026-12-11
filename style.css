@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #fff7f0;
+  color: #4a2c2a;
+}
+
+header {
+  background: #b03060;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+header .aviso {
+  background: rgba(255, 255, 255, 0.2);
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+main { max-width: 900px; margin: 0 auto; padding: 16px; }
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.item {
+  background: #fff;
+  border: 1px solid #f0d5c8;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.item h3 { margin: 0 0 6px; }
+.item .preco { font-weight: bold; color: #b03060; }
+
+button {
+  background: #b03060;
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+button:hover { background: #8f274d; }
+
+#carrinho {
+  background: #fff;
+  border: 2px dashed #b03060;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 24px;
+}
+
+#total { font-size: 18px; font-weight: bold; }
+.whatsapp { color: #2e7d32; font-weight: bold; }
+
+footer { text-align: center; padding: 16px; font-size: 14px; color: #8a6d6b; }
